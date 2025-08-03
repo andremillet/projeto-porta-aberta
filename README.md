@@ -1,10 +1,10 @@
-# Projeto Porta Aberta
+# Comrades
 
 Um sistema operacional minimalista, baseado em Linux, que pode ser iniciado a partir de um pendrive. O sistema é projetado para se conectar automaticamente a um servidor remoto via SSH, criando um túnel reverso para permitir o acesso seguro à máquina host.
 
 ## Conceito
 
-O "Projeto Porta Aberta" é um "appliance" de software: um sistema operacional altamente especializado, pré-configurado para executar uma única função. Neste caso, a função é:
+"Comrades" é um "appliance" de software: um sistema operacional altamente especializado, pré-configurado para executar uma única função. Neste caso, a função é:
 
 1.  Iniciar (boot) em uma máquina desconhecida a partir de um pendrive.
 2.  Detectar e configurar a rede automaticamente (via DHCP).
